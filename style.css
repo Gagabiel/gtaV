@@ -1,0 +1,208 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #121212;
+    color: #f1f1f1;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+header {
+    background-color: #1f1f1f;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+.logo h1 {
+    color: #f2a900;
+    font-size: 2rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    font-size: 1.1rem;
+    color: #f2a900;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #f2a900;
+}
+
+/* Hero */
+#hero {
+    background-image: url('https://i.imgur.com/NkFb8WY.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.hero-text {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* Cards de personagens */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #2a2a2a;
+    border-radius: 10px;
+    padding: 20px;
+    width: 280px;
+    transition: transform 0.3s;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Galeria */
+.imagens {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.imagens img {
+    width: 100%;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.imagens img:hover {
+    transform: scale(1.03);
+}
+
+/* Vídeo */
+.video-container {
+    display: flex;
+    justify-content: center;
+}
+
+iframe {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* Curiosidades */
+#curiosidades ul {
+    list-style: disc inside;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+    font-size: 1.1rem;
+}
+
+/* Opinião */
+#opiniao textarea {
+    width: 80%;
+    max-width: 600px;
+    height: 150px;
+    padding: 15px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 2px solid #f2a900;
+    background-color: #1c1c1c;
+    color: #fff;
+    margin-bottom: 20px;
+    resize: none;
+}
+
+#opiniao button {
+    padding: 12px 25px;
+    background-color: #f2a900;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    color: #000;
+    transition: background-color 0.3s;
+}
+
+#opiniao button:hover {
+    background-color: #ffaa00;
+}
+
+.mensagem-enviada {
+    margin-top: 15px;
+    color: #00ff88;
+    font-weight: bold;
+}
+
+/* Rodapé */
+footer {
+    background-color: #1f1f1f;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.95rem;
+    color: #aaa;
+    margin-top: 40px;
+}
+/* Estilo para a seção hero com a imagem de Los Santos */
+#hero {
+    background-image: url('https://i.imgur.com/VxTTo7K.jpg'); /* A URL da imagem de Los Santos */
+    background-size: cover;  /* Faz a imagem cobrir toda a seção */
+    background-position: center;  /* Centraliza a imagem */
+    color: white;  /* Cor do texto para ficar legível sobre a imagem */
+    text-align: center;  /* Centraliza o texto */
+    padding: 100px 20px;  /* Adiciona espaçamento em cima e embaixo da seção */
+}
+
+/* Estilo para o título e descrição dentro da seção hero */
+.hero-text h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1.2em;
+}

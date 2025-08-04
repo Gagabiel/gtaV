@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio GTA V</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>GTA V</h1>
+            <img src="images.png" alt="Logo GTA V" class="logo-img">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#personagens">Personagens</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#video">Trailer</a></li>
+                <li><a href="#curiosidades">Curiosidades</a></li>
+                <li><a href="#opiniao">Sua Opinião</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-text">
+            <h2>Bem-vindo ao mundo de Los Santos</h2>
+            <p>Explore tudo sobre GTA V neste portfólio interativo.</p>
+        </div>
+    </section>
+
+    <section id="sobre">
+        <h2>Sobre o Jogo</h2>
+        <p>Grand Theft Auto V é um jogo de ação e aventura em mundo aberto, desenvolvido pela Rockstar Games. Lançado em 2013, GTA V é considerado um dos maiores sucessos da história dos videogames, com jogabilidade envolvente, narrativa complexa e liberdade incomparável em um mapa gigantesco que recria a vida urbana da Califórnia fictícia.</p>
+    </section>
+
+    <section id="personagens">
+        <h2>Personagens Principais</h2>
+        <div class="cards">
+            <!-- Card de Michael -->
+            <div class="card">
+                <img src="download.jpeg" alt="Michael">
+                <h3>Michael De Santa</h3>
+                <p>Um ex-assaltante que vive sob proteção federal, tentando equilibrar sua vida familiar com o crime.</p>
+            </div>
+
+            <!-- Card de Franklin -->
+            <div class="card">
+                <img src="download (1).jpeg" alt="Franklin">
+                <h3>Franklin Clinton</h3>
+                <p>Um jovem ambicioso das ruas de Los Santos que busca crescer no mundo do crime.</p>
+            </div>
+
+            <!-- Card de Trevor -->
+            <div class="card">
+                <img src="download (2).jpeg" alt="Trevor">
+                <h3>Trevor Philips</h3>
+                <p>Um criminoso imprevisível e explosivo, ex-piloto militar e parceiro antigo de Michael.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria">
+        <h2>Galeria</h2>
+        <div class="imagens">
+            <img src="https://i.imgur.com/NkFb8WY.jpg" alt="Gameplay 1">
+            <img src="https://i.imgur.com/URzSkHx.jpg" alt="Gameplay 2">
+            <img src="https://i.imgur.com/fzz7Jph.jpg" alt="Gameplay 3">
+        </div>
+    </section>
+
+    <section id="video">
+        <h2>Trailer Oficial</h2>
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/QkkoHAzjnUs" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <section id="curiosidades">
+        <h2>Curiosidades</h2>
+        <ul>
+            <li>GTA V arrecadou mais de 1 bilhão de dólares nos três primeiros dias após o lançamento.</li>
+            <li>O mapa de Los Santos é maior que o de GTA IV, Red Dead Redemption e San Andreas juntos.</li>
+            <li>Trevor foi inspirado em um personagem do próprio ator que o interpreta: Steven Ogg.</li>
+        </ul>
+    </section>
+
+    <section id="opiniao">
+        <h2>Sua Opinião sobre GTA V</h2>
+        <form id="form-opiniao">
+            <textarea placeholder="Compartilhe sua opinião sobre GTA V..." required></textarea>
+            <button type="submit">Enviar</button>
+            <p class="mensagem-enviada" style="display:none;">Obrigado por compartilhar sua opinião!</p>
+        </form>
+    </section>
+
+    <footer>
+        <p>Desenvolvido por [Seu Nome] • Portfólio GTA V &copy; 2025</p>
+    </footer>
+
+    <script>
+        // Simulação do envio do formulário
+        const form = document.getElementById('form-opiniao');
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            form.querySelector('.mensagem-enviada').style.display = 'block';
+            form.reset();
+        });
+    </script>
+</body>
+</html>
